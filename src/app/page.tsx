@@ -107,6 +107,31 @@ export default function HomePage() {
 
       <TrustBar />
 
+      {/* Instant Roof Estimator */}
+      <section className="py-16 md:py-20 bg-white">
+        <div className="mx-auto max-w-7xl px-4">
+          <div className="text-center mb-10">
+            <p className="text-brand-copper font-semibold text-sm uppercase tracking-widest mb-3">
+              Instant Roof Estimate
+            </p>
+            <h2 className="text-3xl md:text-4xl font-extrabold text-brand-navy mb-4">
+              See Your Roof Estimate in Seconds
+            </h2>
+            <p className="text-lg text-brand-charcoal/70 max-w-2xl mx-auto">
+              Enter your address and get an instant ballpark estimate for your roof — no site visit, no waiting, no obligation.
+            </p>
+          </div>
+          <iframe
+            src="https://app.roofr.com/instant-estimator/6b4d1374-c907-4c1b-bc38-80653a459a26/PrescottRoofing"
+            title="Prescott Roofing instant roof estimator"
+            height={600}
+            loading="lazy"
+            style={{ border: 0 }}
+            className="block w-full max-w-[800px] mx-auto rounded-lg shadow-lg"
+          />
+        </div>
+      </section>
+
       {/* Services Grid */}
       <section className="py-16 md:py-20 bg-brand-offwhite">
         <div className="mx-auto max-w-7xl px-4">
