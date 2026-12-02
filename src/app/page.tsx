@@ -69,7 +69,8 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-r from-brand-navy/90 via-brand-navy/80 to-brand-navy/60" />
 
         <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-28 lg:py-32">
-          <div className="max-w-3xl">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
             <p className="text-brand-copper font-semibold text-sm uppercase tracking-widest mb-4">
               Southern New Hampshire&apos;s Trusted Roofing Experts
             </p>
@@ -95,6 +96,18 @@ export default function HomePage() {
                 {siteConfig.phone}
               </a>
             </div>
+            </div>
+
+            {/* Instant roof estimator */}
+            <div className="w-full">
+              <iframe
+                src="https://app.roofr.com/instant-estimator/6b4d1374-c907-4c1b-bc38-80653a459a26/PrescottRoofing"
+                title="Prescott Roofing instant roof estimator"
+                height={600}
+                style={{ border: 0 }}
+                className="block w-full max-w-[560px] mx-auto lg:ml-auto lg:mr-0 rounded-xl shadow-2xl bg-white"
+              />
+            </div>
           </div>
         </div>
 
@@ -106,31 +119,6 @@ export default function HomePage() {
       </section>
 
       <TrustBar />
-
-      {/* Instant Roof Estimator */}
-      <section className="py-16 md:py-20 bg-white">
-        <div className="mx-auto max-w-7xl px-4">
-          <div className="text-center mb-10">
-            <p className="text-brand-copper font-semibold text-sm uppercase tracking-widest mb-3">
-              Instant Roof Estimate
-            </p>
-            <h2 className="text-3xl md:text-4xl font-extrabold text-brand-navy mb-4">
-              See Your Roof Estimate in Seconds
-            </h2>
-            <p className="text-lg text-brand-charcoal/70 max-w-2xl mx-auto">
-              Enter your address and get an instant ballpark estimate for your roof — no site visit, no waiting, no obligation.
-            </p>
-          </div>
-          <iframe
-            src="https://app.roofr.com/instant-estimator/6b4d1374-c907-4c1b-bc38-80653a459a26/PrescottRoofing"
-            title="Prescott Roofing instant roof estimator"
-            height={600}
-            loading="lazy"
-            style={{ border: 0 }}
-            className="block w-full max-w-[800px] mx-auto rounded-lg shadow-lg"
-          />
-        </div>
-      </section>
 
       {/* Services Grid */}
       <section className="py-16 md:py-20 bg-brand-offwhite">
