@@ -103,7 +103,7 @@ export default function HomePage() {
               <iframe
                 src="https://app.roofr.com/instant-estimator/6b4d1374-c907-4c1b-bc38-80653a459a26/PrescottRoofing"
                 title="Prescott Roofing instant roof estimator"
-                height={600}
+                height={720}
                 style={{ border: 0 }}
                 className="block w-full max-w-[560px] mx-auto lg:ml-auto lg:mr-0 rounded-xl shadow-2xl bg-white"
               />
